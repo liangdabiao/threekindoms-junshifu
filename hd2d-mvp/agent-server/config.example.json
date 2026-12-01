@@ -1,0 +1,9 @@
+{
+  "port": 8765,
+  "baseUrl": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "apiKey": "sk-你的 DeepSeek API Key",
+  "turnTimeoutMs": 30000,
+  "policyTimeoutMs": 12000,
+  "orderTimeoutMs": 15000
+}

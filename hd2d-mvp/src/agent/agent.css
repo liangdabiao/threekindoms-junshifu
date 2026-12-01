@@ -1,0 +1,80 @@
+/* 军师控制台侧边栏：右侧常驻，收起后只剩一枚小签。样式自成一格（agc- 前缀），不碰游戏自己的类。 */
+.agc {
+  position: fixed; top: 12px; right: 12px; z-index: 2600;
+  width: 288px; max-height: calc(100vh - 24px);
+  display: flex; flex-direction: column;
+  background: linear-gradient(160deg, #1d2229f2, #14181df2);
+  border: 1px solid #3a4656; border-radius: 10px;
+  box-shadow: 0 6px 24px #0009;
+  color: #d8dee6; font: 13px/1.5 'Noto Serif SC', serif;
+  user-select: none;
+}
+.agc.min { width: auto; max-height: none; }
+.agc.min .agc-body { display: none; }
+.agc-head {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 12px; cursor: pointer;
+  border-bottom: 1px solid #2c3542; letter-spacing: 2px;
+}
+.agc.min .agc-head { border-bottom: none; }
+.agc-head b { color: #e8c987; font-size: 14px; }
+.agc-flex { flex: 1; }
+.agc-min {
+  border: none; background: none; color: #8fa0b3; cursor: pointer;
+  font-size: 15px; padding: 0 4px;
+}
+.agc-body { display: flex; flex-direction: column; padding: 8px 10px 10px; gap: 8px; overflow: hidden; }
+.agc-row { display: flex; align-items: center; gap: 6px; }
+.agc-status { font-size: 12px; color: #9fb2c8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.agc-ctrl { gap: 8px; }
+.agc-btn {
+  flex: 1; padding: 7px 0; text-align: center; cursor: pointer;
+  background: #263140; color: #cfe0f2;
+  border: 1px solid #3d4d61; border-radius: 7px; font: inherit;
+}
+.agc-btn:hover { background: #2f3d4f; }
+.agc-btn:disabled { opacity: 0.45; cursor: default; }
+.agc-toggle.on { background: #51331f; border-color: #8a5a2e; color: #ffd9a0; }
+.agc-hint { color: #7d8ea1; flex: none; }
+.agc-modes { display: flex; gap: 4px; flex: 1; }
+.agc-mode {
+  flex: 1; padding: 5px 0; cursor: pointer; font: inherit; font-size: 12px;
+  background: #202835; color: #aabbcd; border: 1px solid #333f4f; border-radius: 6px;
+}
+.agc-mode.on { background: #274357; border-color: #3f6d8e; color: #cfe8ff; }
+.agc-llmrow { gap: 6px; }
+.agc-llm, .agc-voice { flex: none !important; padding: 4px 10px !important; font-size: 12px; }
+.agc-llm.on { background: #1f3a2c; border-color: #3e6b50; color: #a9e8c0; }
+.agc-voice.on { background: #26374f; border-color: #3e5b8e; color: #b9d4f5; }
+.agc-flex { flex: 1; }
+.agc-dot { width: 8px; height: 8px; border-radius: 50%; background: #556; flex: none; }
+.agc-dot.ready { background: #63d68c; }
+.agc-dot.thinking { background: #e8c987; animation: agcpulse 1s infinite alternate; }
+.agc-dot.connecting { background: #7f9ec2; }
+.agc-dot.error, .agc-dot.off { background: #6b5560; }
+@keyframes agcpulse { from { opacity: 0.5; } to { opacity: 1; } }
+.agc-llmtext { color: #7d8ea1; font-size: 11px; }
+.agc-orderrow { gap: 6px; }
+.agc-order {
+  flex: 1; min-width: 0; padding: 6px 8px;
+  background: #1a2029; color: #d8dee6;
+  border: 1px solid #333f4f; border-radius: 6px; font: inherit; font-size: 12px;
+}
+.agc-order:focus { outline: none; border-color: #3f6d8e; }
+.agc-send { flex: none !important; width: 52px; padding: 6px 0 !important; font-size: 12px; }
+.agc-diag { flex: none !important; width: 58px; padding: 6px 0 !important; font-size: 12px; }
+.agc-feed {
+  flex: 1; overflow-y: auto; min-height: 140px; max-height: 46vh;
+  border-top: 1px solid #2c3542; padding-top: 6px;
+  scrollbar-width: thin; scrollbar-color: #3a4656 transparent;
+}
+.agc-line { display: flex; gap: 7px; padding: 2.5px 2px; margin: 0; font-size: 12px; line-height: 1.45; }
+.agc-line i {
+  flex: none; width: 18px; height: 18px; margin-top: 1px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #263140; color: #e8c987; border-radius: 4px;
+  font-style: normal; font-size: 11px;
+}
+.agc-line.k-军略 i, .agc-line.k-战场 i { color: #ff9d80; }
+.agc-line.k-军师 i { color: #9fd8a8; }
+.agc-line span { color: #c3cdd8; word-break: break-all; }

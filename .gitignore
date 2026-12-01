@@ -1,0 +1,15 @@
+# 密钥与本地配置（绝不能提交）
+hd2d-mvp/agent-server/config.local.json
+
+# 运行产物
+hd2d-mvp/agent-server/logs/
+hd2d-mvp/agent-server/server-run.log
+hd2d-mvp/agent-server/server-err.log
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 诊断导出
+agent-diag-*.json
