@@ -24,6 +24,8 @@
 ## 📸 演示
 
 （截图/视频占位——运行后右侧会出现「军师府」控制台侧边栏）
+<img width="2051" height="1230" alt="微信图片_20261201161620_158_69" src="https://github.com/user-attachments/assets/c745f992-74d7-4a84-a9d8-59fbcfb3e103" />
+
 
 ## 🔍 工作原理
 
@@ -116,3 +118,4 @@ node hd2d-mvp/agent-server/server.mjs
   且不得商用
 - 大模型：[DeepSeek](https://www.deepseek.com)（`deepseek-flash`，OpenAI 兼容接口，用户自备 Key）
 - 致谢原作团队的重制工程——本 Mod 的每一行都站在它的肩膀上（io 桥、warview API、commitguard、pace……）
+- https://linux.do 社区支持
